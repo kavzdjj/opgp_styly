@@ -4,7 +4,6 @@ import javafx.animation.RotateTransition;
 import javafx.animation.ScaleTransition;
 import javafx.application.Platform;
 import javafx.fxml.FXML;
-import javafx.scene.control.Slider;
 import javafx.scene.image.ImageView;
 import javafx.util.Duration;
 
@@ -13,19 +12,11 @@ public class Controller {
     @FXML
     private ImageView obrazok;
 
-    @FXML
-    private Slider slider;
-
     private boolean zvacsene = false;
 
     @FXML
     private void zatvor() {
         Platform.exit();
-    }
-
-    @FXML
-    private void rotuj() {
-        obrazok.setRotate(slider.getValue());
     }
 
     @FXML
@@ -38,7 +29,7 @@ public class Controller {
     @FXML
     private void logoVrati() {
         RotateTransition rotateTransition = new RotateTransition(Duration.millis(250), obrazok);
-        rotateTransition.setToAngle(slider.getValue());
+        rotateTransition.setToAngle(-12);
         rotateTransition.play();
     }
 
@@ -50,8 +41,8 @@ public class Controller {
             scaleTransition.setToX(1.0);
             scaleTransition.setToY(1.0);
         } else {
-            scaleTransition.setToX(1.2);
-            scaleTransition.setToY(1.2);
+            scaleTransition.setToX(2.5);
+            scaleTransition.setToY(2.5);
         }
 
         zvacsene = !zvacsene;
