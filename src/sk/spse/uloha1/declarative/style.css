@@ -1,0 +1,25 @@
+.root {
+    -fx-background-image: url("calculator.jpeg");
+    -fx-background-size: cover;
+}
+
+.value-label {
+    -fx-text-fill: #930b1e;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.unit-label {
+    -fx-text-fill: #930b1e;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.text-field {
+    -fx-text-fill: #930b1e;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-opacity: 0.8;
+    -fx-border-color: #930b1e;
+    -fx-background-color: white;
+}

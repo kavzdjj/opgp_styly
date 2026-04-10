@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="sk.spse.uloha1.declarative.Controller">
+    <padding>
+        <Insets bottom="20.0" left="15.0" right="15.0" top="25.0" />
+    </padding>
+    <children>
+        <HBox alignment="CENTER_RIGHT" spacing="12.0">
+            <children>
+                <Label alignment="CENTER_RIGHT" contentDisplay="RIGHT" styleClass="value-label" text="Stupne Celsia:" HBox.hgrow="NEVER" />
+                <TextField fx:id="cField" onKeyTyped="#convertCtoF" />
+                <Label alignment="CENTER_RIGHT" contentDisplay="RIGHT" styleClass="unit-label" text="°C" />
+            </children>
+        </HBox>
+        <HBox alignment="CENTER_RIGHT" spacing="12.0">
+            <children>
+                <Label styleClass="value-label" text="Stupne Fahrenheita:" />
+                <TextField fx:id="fField" onKeyTyped="#convertFtoC" />
+                <Label styleClass="unit-label" text="°F" />
+            </children>
+        </HBox>
+    </children>
+</VBox>
